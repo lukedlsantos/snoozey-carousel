@@ -1,0 +1,10 @@
+{
+  "name": "look test",
+  "alt": "A test cover for checking the brand's carousel look.",
+  "slides": [
+    {"type": "cover", "head": "Does this look like *us*?", "sub": "A test render of the cover, the inside and the numbers."},
+    {"type": "point", "head": "Inside slides carry *one idea*.", "body": "A short headline, then at most twenty-five words under it, at a size a phone can read."},
+    {"type": "metric", "head": "A real number, big", "metric": "8 → 30", "label": "what the number counts, in plain words"},
+    {"type": "cta", "head": "One ask, at the *end*.", "sub": "Comment a keyword, save it, or follow."}
+  ]
+}

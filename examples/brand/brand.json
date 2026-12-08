@@ -1,0 +1,28 @@
+{
+  "name": "Example Studio",
+  "handle": "@examplestudio",
+  "platforms": [
+    "instagram"
+  ],
+  "site": "",
+  "outputs": "~/Documents/snoozey-social",
+  "never_name": [],
+  "fact_sources": [],
+  "look": {
+    "fonts": [],
+    "font": "system-ui, -apple-system, 'Segoe UI', sans-serif",
+    "wordmark": "Example Studio",
+    "colors": {
+      "bg": "#10231f",
+      "text": "#f4efe6",
+      "muted": "rgba(244,239,230,.62)",
+      "accent": "#f2b84b",
+      "cover_bg": "#f2b84b",
+      "cover_text": "#10231f",
+      "cover_muted": "rgba(16,35,31,.64)",
+      "cover_accent": "#10231f"
+    },
+    "theme_css": "",
+    "ornament": ""
+  }
+}

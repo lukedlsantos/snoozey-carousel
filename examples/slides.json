@@ -1,0 +1,37 @@
+{
+  "name": "quote follow-up",
+  "alt": "Cover: Your quotes are not losing on price. Four slides about following up within a day.",
+  "slides": [
+    {
+      "type": "cover",
+      "head": "Your quotes aren't losing on *price*.",
+      "sub": "They lose in the three days nobody follows up."
+    },
+    {
+      "type": "point",
+      "head": "The quote goes out. Then *silence*.",
+      "body": "Most buyers compare two or three quotes in a week. The one that follows up first is the one they remember."
+    },
+    {
+      "type": "metric",
+      "head": "Follow up inside a day",
+      "metric": "X → Y",
+      "label": "what the number counts, from your own proof"
+    },
+    {
+      "type": "list",
+      "head": "The one-day follow-up",
+      "items": [
+        "Send the quote before noon",
+        "Add one question about their date",
+        "Call, do not email, on day two",
+        "Write down what they said"
+      ]
+    },
+    {
+      "type": "cta",
+      "head": "Want the *template*?",
+      "sub": "Comment QUOTE and save this post."
+    }
+  ]
+}

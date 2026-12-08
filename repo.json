@@ -1,0 +1,13 @@
+{
+  "name": "snoozey-carousel",
+  "description": "Claude skill: write an Instagram carousel and render the finished 1080x1350 slides in your brand's look.",
+  "topics": [
+    "claude-code",
+    "claude-skills",
+    "instagram",
+    "carousel",
+    "content-creation",
+    "social-media",
+    "design"
+  ]
+}
